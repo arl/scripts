@@ -114,3 +114,15 @@ commit to sign-off:
 # Reset author for single commit
 
     git commit --amend --reset-author
+
+
+# Reset author of multiple commits
+
+    git rebase -i SHA
+    pick bef03ed Revert "Add the correct link to Brie"
+    exec git commit --amend --reset-author -CHEAD
+    pick 74dd8b3 New folder
+    exec git commit --amend --reset-author -CHEAD
+    pick 56aedbe remove old folder
+    exec git commit --amend --reset-author -CHEAD
+
