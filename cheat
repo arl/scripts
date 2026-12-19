@@ -19,6 +19,7 @@ function print_usage()
     echo -e "\t\tvscode\tfor vscode cheat sheet"
     echo -e "\t\ted\tfor ed commands cheat sheet"
     echo -e "\t\tmake\tfor GNU make cheat sheet"
+    echo -e "\t\tregex\tfor regex cheat sheet (grep, sed, rg, ag)"
     echo -e "\t\tscreen\tfor screen cheat sheet"
     echo -e "\t\tsed\tfor sed cheat sheet"
     echo -e "\t\tvim\tfor vim command cheat sheet for programmers"
@@ -45,6 +46,7 @@ case $cmdname in
     code|vscode)     cheatfile="${cheatsheets}/vscode.md" ;;
     ed)              cheatfile="${cheatsheets}/ed.unix.text.editor.cheat.sheet.txt" ;;
     make)            cheatfile="${cheatsheets}/make.md" ;;
+    re|regex|regexp) cheatfile="${cheatsheets}/regex.md" ;;
     screen)          cheatfile="${cheatsheets}/screen.cheat.sheet.txt" ;;
     sed)             cheatfile="${cheatsheets}/sed.stream.editor.cheat.sheet.txt" ;;
     vi|vim)          cheatfile="${cheatsheets}/neovim.md" ;;
